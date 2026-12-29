@@ -1,0 +1,23 @@
+*.iml
+.gradle
+local.properties
+build/
+.idea/
+
+# This PC's own settings
+local.properties
+.idea/
+*.iml
+
+# Built apps (too big for GitHub, rebuilt from the code)
+*.apk
+*.aab
+/SarXcam-arm64.zip
+
+# Signing keys must never be uploaded
+*.jks
+*.keystore
+keystore.properties
+
+.gradle/
+build/
